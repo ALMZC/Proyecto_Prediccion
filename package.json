@@ -5,7 +5,7 @@
     "express": "^5.2.1",
     "mongoose": "^9.6.3"
   },
-  "name": "actividad_excentarml",
+  "name": "programa_prediccion_alumnos_reprobados",
   "version": "1.0.0",
   "description": "",
   "main": "app.js",
@@ -16,5 +16,13 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ALMZC/Actividad_Excentar_ML.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ALMZC/Actividad_Excentar_ML/issues"
+  },
+  "homepage": "https://github.com/ALMZC/Actividad_Excentar_ML#readme"
 }

@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
-import { test } from "./backend/controllers/productos.controllers.js";
+import { test } from "./backend/controllers/prediccion.controllers.js";
 
 //Conexion a la base de datos
 dotenv.config();
